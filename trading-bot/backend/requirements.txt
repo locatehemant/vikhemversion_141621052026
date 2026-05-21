@@ -1,0 +1,59 @@
+# ── Web Framework ─────────────────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+
+# ── Pydantic & Settings ───────────────────────────────────────────────────────
+pydantic[email]==2.7.1
+pydantic-settings==2.3.1
+
+# ── Database ──────────────────────────────────────────────────────────────────
+sqlalchemy[asyncio]==2.0.30
+asyncpg==0.29.0
+alembic==1.13.1
+
+# ── Task Queue ────────────────────────────────────────────────────────────────
+celery[redis]==5.4.0
+flower==2.0.1
+redis==5.0.4
+# nest-asyncio removed: replaced with thread-local event loop pattern
+
+# ── Auth & Security ───────────────────────────────────────────────────────────
+# python-jose removed (CVE-2024-33663/33664) — replaced with PyJWT
+PyJWT[crypto]==2.8.0
+# passlib+bcrypt removed (passlib abandoned, bcrypt 4.x incompatibility) — replaced with argon2
+argon2-cffi==23.1.0
+pyotp==2.9.0
+cryptography==42.0.8
+
+# ── Rate Limiting ─────────────────────────────────────────────────────────────
+slowapi==0.1.9
+
+# ── Logging & Observability ───────────────────────────────────────────────────
+python-json-logger==2.0.7
+asgi-correlation-id==4.3.1
+
+# ── HTTP Client ───────────────────────────────────────────────────────────────
+httpx==0.27.0
+websockets==12.0
+
+# ── Broker APIs ───────────────────────────────────────────────────────────────
+kiteconnect==5.0.1
+dhanhq>=2.0.0
+
+# ── Data & Analysis ───────────────────────────────────────────────────────────
+pandas==2.2.2
+numpy==1.26.4
+scipy==1.13.1
+
+# ── Backtesting ───────────────────────────────────────────────────────────────
+vectorbt==0.26.2
+
+# ── NSE Data (free, no auth) ──────────────────────────────────────────────────
+jugaad-data>=0.24
+
+# ── Scheduling ────────────────────────────────────────────────────────────────
+APScheduler==3.10.4
+
+# ── Notifications ────────────────────────────────────────────────────────────
+# httpx already listed above under HTTP Client
